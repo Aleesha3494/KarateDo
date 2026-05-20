@@ -1,0 +1,147 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+body{
+    background:#111;
+    color:white;
+}
+
+/* HEADER */
+
+header{
+    text-align:center;
+    padding:60px 20px;
+    background:linear-gradient(
+        135deg,
+        #730313,
+        #000
+    );
+}
+
+header h1{
+    font-size:60px;
+    margin-bottom:15px;
+    letter-spacing:2px;
+}
+
+header p{
+    font-size:22px;
+    color:#ddd;
+}
+
+/* CONTAINER */
+
+.champions-container{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    flex-wrap:wrap;
+    padding:60px;
+}
+
+/* CARD */
+
+.champion-card,
+.api-card{
+
+    width:320px;
+    background:#1b1b1b;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,0.5);
+    transition:0.4s;
+    text-align:center;
+    padding-bottom:25px;
+    border:1px solid #333;
+}
+
+.champion-card:hover,
+.api-card:hover{
+
+    transform:
+    translateY(-12px)
+    scale(1.03);
+
+    box-shadow:0 15px 35px rgba(255,0,0,0.3);
+}
+
+/* IMAGE */
+
+.champion-card img{
+
+    width:100%;
+    height:340px;
+    object-fit:cover;
+    transition:0.4s;
+}
+
+.champion-card:hover img{
+
+    transform:scale(1.05);
+}
+
+/* TEXT */
+
+.champion-card h2{
+
+    margin-top:20px;
+    font-size:28px;
+    color:#ff4d4d;
+}
+
+.champion-card p{
+
+    margin:15px;
+    font-size:18px;
+    color:#ccc;
+    line-height:1.6;
+}
+
+/* BUTTON */
+
+.champion-card a,
+.api-card button{
+
+    display:inline-block;
+    margin-top:15px;
+    padding:12px 22px;
+    background:#730313;
+    color:white;
+    text-decoration:none;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.3s;
+    font-size:16px;
+}
+
+.champion-card a:hover,
+.api-card button:hover{
+
+    background:#c4001d;
+}
+
+/* API */
+
+.api-card{
+
+    padding:30px;
+}
+
+.api-card h2{
+
+    color:#ff4d4d;
+    margin-bottom:20px;
+}
+
+#apiResult{
+
+    margin-top:25px;
+    line-height:2;
+    font-size:18px;
+    color:#ddd;
+}
